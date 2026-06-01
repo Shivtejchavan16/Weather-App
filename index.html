@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEATHER APP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <form class="search-box">
+        <input type="search" placeholder="Search for a city..." class="search">
+        <button type="submit" id="search_btn"><img src="https://img.icons8.com/?size=100&id=7695&format=png&color=FFFFFF" class="search_img" alt=""></button>
+    </form>
+    <div class="loader" id="hide"></div>
+    <p id="error" class="error-hidden"></p>
+    <div class="sec_2">
+        <div class="part_1">
+            <p class="city">Pune</p>
+            <p class="date">2026-01-10 Saturday 14:41</p>
+            <p class="temp">7 <span class="c">°C</span></p>
+            <p class="condition">Partly Cloudy</p>
+        </div>
+        <div class="part_2">
+            <img id="condition-img" src="" alt="">
+        </div>
+    </div>
+    <div class="sec_3">
+        <div class="box1 wind">
+           <div class="img img-w">
+            <img src="https://img.icons8.com/?size=100&id=EWjiSSGn5H9O&format=png&color=FFFFFF" alt="" class="wind-img">
+            <p>Wind</p>
+           </div>
+           <p class="value" id="wind">12mph</p>
+        </div>
+        <div class="box1 humidity">
+           <div class="img img-h">
+            <img src="https://img.icons8.com/?size=100&id=79570&format=png&color=FFFFFF" alt="" class="humidity-img">
+             <p>Humidity</p>
+           </div>
+           <p class="value" id="humidity">65%</p>
+        </div>
+        <div class="box1 visibility">
+           <div class="img img-v">
+            <img src="https://img.icons8.com/?size=100&id=60022&format=png&color=FFFFFF" alt="" class="visibility-img">
+             <p>Visibility</p>
+           </div>
+           <p class="value" id="visibility">10 mi</p>
+        </div>
+        <div class="box1 pressure">
+            <div class="img img-p">
+            <img src="https://img.icons8.com/?size=100&id=101157&format=png&color=FFFFFF" alt="" class="pressure-img">
+             <p>Pressure</p>
+           </div>
+           <p class="value" id="pressure">30.12 in</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
